@@ -1,0 +1,17 @@
+[package]
+name = "svgterm-generator"
+description = "Native procedural terminal-session generator with a pluggable engine trait"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+svgterm-core = { path = "../svgterm-core" }
+
+[features]
+default = []
+# Compile the AI engine design stub (see docs/CPU_INFERENCE.md). The stub
+# refuses to generate: no model weights ship with svgterm.
+ai = []

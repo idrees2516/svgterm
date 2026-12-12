@@ -1,0 +1,7 @@
+[package]
+name = "svgterm-grammar"
+version.workspace = true
+edition.workspace = true
+description = "OPT-F7: one grammar, many consumers. Phase 0 ships the dialect tables and the streaming validator that guards every input path; the pushdown automaton + token masks, GBNF and JSON-Schema emitters land in Phase 3."
+
+[dependencies]

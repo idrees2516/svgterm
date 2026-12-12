@@ -1,0 +1,7 @@
+[package]
+name = "svgterm-golden"
+version.workspace = true
+edition.workspace = true
+description = "Golden-data harness: SHA-256 (FIPS 180-4, dependency-free) and manifest verification for golden/."
+
+[dependencies]

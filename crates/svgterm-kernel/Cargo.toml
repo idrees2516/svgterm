@@ -1,0 +1,7 @@
+[package]
+name = "svgterm-kernel"
+version.workspace = true
+edition.workspace = true
+description = "CPU kernels (2.2): Phase 0 ships the audited scalar references + startup dispatch scaffold + the membw microbenchmark (2.8). AVX2/VNNI/NEON kernels land in Phase 1 behind the same function-pointer table."
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "svgterm-player"
+description = "Render terminal sessions as self-contained animated SVG (SMIL)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+svgterm-core = { path = "../svgterm-core" }

@@ -1,0 +1,7 @@
+[package]
+name = "svgterm-arena"
+version.workspace = true
+edition.workspace = true
+description = "OPT-F6: one arena scene graph (NodeId(u32), SoA) — the single sink for the XML parser, the native model token stream, the tracer, and AI patch ops. XML text exists only on export."
+
+[dependencies]

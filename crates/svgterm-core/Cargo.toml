@@ -1,0 +1,13 @@
+[package]
+name = "svgterm-core"
+description = "Terminal model: cell grid, VT/ANSI parser, asciinema cast types, themes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+unicode-width = { workspace = true }

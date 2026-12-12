@@ -1,0 +1,591 @@
+{
+ "generator": "oracle/make_corpus.py",
+ "seed": 20261212,
+ "numpy": "2.1.3",
+ "count": 53,
+ "images": [
+  {
+   "name": "diagram-00",
+   "file": "diagram-00.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "86c47bb6b5113bcdbd6cf1e21e2946d1d78170020a97bc9d46549c5a9c4df244"
+  },
+  {
+   "name": "diagram-01",
+   "file": "diagram-01.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "23a1463717e47c8ae59af7808406217d2425114a83d98da7def0c67b5648c7fc"
+  },
+  {
+   "name": "diagram-02",
+   "file": "diagram-02.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "a024db4445f63598e24b3a0c894eb5186c8b54722507f35ed05919032a18e30b"
+  },
+  {
+   "name": "diagram-03",
+   "file": "diagram-03.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "9f2fc549571d6ffc33652d5b089adb6b414d01ebc7bfc26bce6390842cb7f88b"
+  },
+  {
+   "name": "diagram-04",
+   "file": "diagram-04.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "8941cb9110453ffefb9dba774163cc738bcefecdac2dbe3da05fcd98d776f5bf"
+  },
+  {
+   "name": "diagram-05",
+   "file": "diagram-05.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "540622696e34e7731dd39e48e2ffb734c8fd9afc52c80d6297a700c37ea675af"
+  },
+  {
+   "name": "diagram-06",
+   "file": "diagram-06.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "da9abe3ad1548e643403ca7fc5a99708ecaea069547dcc943ad1d0a94e574ece"
+  },
+  {
+   "name": "diagram-07",
+   "file": "diagram-07.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "084518a6bdcb167d37d737a7eb04dfb6a2d415ff0a4db7bdf0dba285925a76dc"
+  },
+  {
+   "name": "diagram-08",
+   "file": "diagram-08.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "ec30c751cb9bae7a6163121a904429b832ab834635bd7e793a3bf06bde9e9bfa"
+  },
+  {
+   "name": "diagram-09",
+   "file": "diagram-09.png",
+   "category": "diagram",
+   "note": "boxes+arrows",
+   "size": [
+    800,
+    600
+   ],
+   "sha256": "6fdcd098916b587822f89869b3368efe37a84a9d604fe13459feb1501cbb9a93"
+  },
+  {
+   "name": "icon-00",
+   "file": "icon-00.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    512,
+    512
+   ],
+   "sha256": "cb1d072c9d8230bf263e7ccd079bb255308207a56a94ec2cf6532810d7d623be"
+  },
+  {
+   "name": "icon-01",
+   "file": "icon-01.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    448,
+    576
+   ],
+   "sha256": "c24d5fbe6912a235b0750d86f9bac25515b7bbf4247a1aeb613452dd5a2840c2"
+  },
+  {
+   "name": "icon-02",
+   "file": "icon-02.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    512,
+    512
+   ],
+   "sha256": "25d7dedad3100fc8e47ca8f0c77c2b658fcb22db83aaaf3dd474056ed346a618"
+  },
+  {
+   "name": "icon-03",
+   "file": "icon-03.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    448,
+    576
+   ],
+   "sha256": "163fe51e9e13aaf7d352c0ea335bdaf650d05c16ef5f0c51033024f3af5d9a15"
+  },
+  {
+   "name": "icon-04",
+   "file": "icon-04.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    512,
+    512
+   ],
+   "sha256": "52e4f90f20f3774aa52abe5fd45827be347c07259574e56b924e6848b789a7db"
+  },
+  {
+   "name": "icon-05",
+   "file": "icon-05.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    448,
+    576
+   ],
+   "sha256": "7a3ec14519b404ce03b96f01f6332f6d124c16bd837d24451bb38837a0286947"
+  },
+  {
+   "name": "icon-06",
+   "file": "icon-06.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    512,
+    512
+   ],
+   "sha256": "43c558fa317c85e8ac103ed7dc316b53bf5b42e938ee760103a0204e90ce42c0"
+  },
+  {
+   "name": "icon-07",
+   "file": "icon-07.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    448,
+    576
+   ],
+   "sha256": "65bd11e596701c281c79c672d08309370da47db0a67e0a38a7d034f0ae6ca318"
+  },
+  {
+   "name": "icon-08",
+   "file": "icon-08.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    512,
+    512
+   ],
+   "sha256": "01ffb242d60987a7ae3e1c1783b1bbbc9ebf81e251fe54011904a081958877ea"
+  },
+  {
+   "name": "icon-09",
+   "file": "icon-09.png",
+   "category": "icon",
+   "note": "flat geometric",
+   "size": [
+    448,
+    576
+   ],
+   "sha256": "0015a64bb0603f5511b9f63f9c38f72e4bb917e97f76111ad68bec3d3f0b8fe2"
+  },
+  {
+   "name": "lineart-00",
+   "file": "lineart-00.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "f8adfb01b8bee5faf83c0f32c0b35c3d8c0b14c4fa99899f73eccca7c9e5d499"
+  },
+  {
+   "name": "lineart-01",
+   "file": "lineart-01.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "0878eb550dc68440ce507fa71a480b37bd6f7044c3707cc19fc134328f468a05"
+  },
+  {
+   "name": "lineart-02",
+   "file": "lineart-02.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "c6b3f932d989042d32bfbfb43c50ba5194ba46bbb8ae4bb8bf27325a1ba5b721"
+  },
+  {
+   "name": "lineart-03",
+   "file": "lineart-03.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "e3cf0f861f31799b0803748a602a04cceadc6703ec09c9ad440cf654efd705d4"
+  },
+  {
+   "name": "lineart-04",
+   "file": "lineart-04.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "b2078ccc1287749d4c34e54022cdc4e584501a42c058c54d8462f93eabce1046"
+  },
+  {
+   "name": "lineart-05",
+   "file": "lineart-05.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "b3c2ee275ffab5d3763632d25484aadecddc0660d7275cdb2dc847ed39725488"
+  },
+  {
+   "name": "lineart-06",
+   "file": "lineart-06.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "28982d4e566cd8c5858638900fb6566ccf8000d569a88434a24703deed7c1efb"
+  },
+  {
+   "name": "lineart-07",
+   "file": "lineart-07.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "2aca45b6d7835fb6434154f70b34319c3c50126e9455d51b6b389f7d4150d767"
+  },
+  {
+   "name": "lineart-08",
+   "file": "lineart-08.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "ca7e1b1012ca5ded02b968ef24b9abecf7b3e34c6c84884e0ec895cd279b1c61"
+  },
+  {
+   "name": "lineart-09",
+   "file": "lineart-09.png",
+   "category": "line-art",
+   "note": "polyline/arc strokes",
+   "size": [
+    640,
+    480
+   ],
+   "sha256": "6b63b96a19d908993a2fc19094d5465d502150e7c5cb9461d1c9c41053a5941c"
+  },
+  {
+   "name": "photoish-00",
+   "file": "photoish-00.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    768,
+    512
+   ],
+   "sha256": "19e28b768daea0ccf8a4f973f548eb93f200a0266315e7cbaa53e6e519f09685"
+  },
+  {
+   "name": "photoish-01",
+   "file": "photoish-01.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    512,
+    768
+   ],
+   "sha256": "869540d122a97e260d3d8e202de8d57ba25a062369f0344660d4b58e8b95eece"
+  },
+  {
+   "name": "photoish-02",
+   "file": "photoish-02.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    768,
+    512
+   ],
+   "sha256": "33a2a5be529d2ee33bba0c5789d3c1c790788166062f675c2c04eab22373140b"
+  },
+  {
+   "name": "photoish-03",
+   "file": "photoish-03.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    512,
+    768
+   ],
+   "sha256": "ce7dfdf06156e1c6c32d8b3c9693aea1e1954df5782e582a721c13af2e405144"
+  },
+  {
+   "name": "photoish-04",
+   "file": "photoish-04.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    768,
+    512
+   ],
+   "sha256": "e13671601c6632ccafb84761d1e59cf2e2996173455ce3bd1a66571e0a9a30c4"
+  },
+  {
+   "name": "photoish-05",
+   "file": "photoish-05.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    512,
+    768
+   ],
+   "sha256": "ca57186b0b17cf9e48934f0856d3ac8b2fd72b837a4099ec779ef55b299a9a3b"
+  },
+  {
+   "name": "photoish-06",
+   "file": "photoish-06.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    768,
+    512
+   ],
+   "sha256": "91c6ee82f0a429d40123e411e6eab704aa4895fba78c281df31ce9d8703c4d7b"
+  },
+  {
+   "name": "photoish-07",
+   "file": "photoish-07.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    512,
+    768
+   ],
+   "sha256": "5cce95befb540885cfb28bf88f395e7901feb4f3de85a1eb6435770aeafc9aa3"
+  },
+  {
+   "name": "photoish-08",
+   "file": "photoish-08.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    768,
+    512
+   ],
+   "sha256": "9c8302b798f77840cf3650ffa371e4a2054b88b2fcc1272e81c0c6fb72e22dde"
+  },
+  {
+   "name": "photoish-09",
+   "file": "photoish-09.png",
+   "category": "photo-like",
+   "note": "gradient+noise blobs",
+   "size": [
+    512,
+    768
+   ],
+   "sha256": "c91c56e662e2087b552d5de401b1bb9e52f56374762ed15648aaacd267e98576"
+  },
+  {
+   "name": "real-lilac",
+   "file": "real-lilac.png",
+   "category": "photo",
+   "note": "Qwen-SVG lilac render",
+   "size": [
+    1024,
+    683
+   ],
+   "sha256": "ff4414f5e4b621eb531957c0bbb9750c996d1c7dcb61745bd7176fc4967973d9"
+  },
+  {
+   "name": "real-spring",
+   "file": "real-spring.png",
+   "category": "text/calligraphy",
+   "note": "Qwen-SVG spring render",
+   "size": [
+    1744,
+    1816
+   ],
+   "sha256": "37daee854291866bcfe878247d007558d31c27cc39fa3c60aa15518840bd4fbc"
+  },
+  {
+   "name": "real-usvg-logo",
+   "file": "real-usvg-logo.png",
+   "category": "logo",
+   "note": "Unlimited-SVG logo",
+   "size": [
+    972,
+    611
+   ],
+   "sha256": "7c62cd7533ad5c9337c6c736faea980e0b69c658f3e30f1088a20deac1ed6a10"
+  },
+  {
+   "name": "textheavy-00",
+   "file": "textheavy-00.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    540
+   ],
+   "sha256": "febcca423f966b828d7c284629166ad5fbcd79d034fcbac16989b57ba7d98e2e"
+  },
+  {
+   "name": "textheavy-01",
+   "file": "textheavy-01.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    700
+   ],
+   "sha256": "ea6f13c5df534a1a047717b3b0b10bcf5938dca84cd221877bc0628ba7865204"
+  },
+  {
+   "name": "textheavy-02",
+   "file": "textheavy-02.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    540
+   ],
+   "sha256": "6ee1edcae52f70657eddda78f6ebb8283803722e0433f4220258bfb6063d3b70"
+  },
+  {
+   "name": "textheavy-03",
+   "file": "textheavy-03.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    700
+   ],
+   "sha256": "5c548f9226125c76b6962b1aeffbe918daab20a9ed48e3689745ac4a943a148d"
+  },
+  {
+   "name": "textheavy-04",
+   "file": "textheavy-04.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    540
+   ],
+   "sha256": "c66816d5268822aa8e582332cf07e6a42e97a9a1249d390ad9274d3786260cb2"
+  },
+  {
+   "name": "textheavy-05",
+   "file": "textheavy-05.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    700
+   ],
+   "sha256": "2c52464b8dbc8042c3001e97ed72289eb7d2e58d808141d59cb104b81ee9338f"
+  },
+  {
+   "name": "textheavy-06",
+   "file": "textheavy-06.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    540
+   ],
+   "sha256": "5937f7474334291cb3c58a46318dd0d7938d5a6cd075846fd469a4e6c4d2005c"
+  },
+  {
+   "name": "textheavy-07",
+   "file": "textheavy-07.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    700
+   ],
+   "sha256": "92e953558e7310100b45a862ea636c89d1913c8e1ccc3babe2bcf8b4dc9fdfbc"
+  },
+  {
+   "name": "textheavy-08",
+   "file": "textheavy-08.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    540
+   ],
+   "sha256": "87d09d2aa82eb647e6cd15ec14444f02d1e98765ceeaed88fc9ee6ed8ec2c920"
+  },
+  {
+   "name": "textheavy-09",
+   "file": "textheavy-09.png",
+   "category": "text-heavy",
+   "note": "dense paragraph lines",
+   "size": [
+    900,
+    700
+   ],
+   "sha256": "2d50094eef72b4528907c498126cc3d6df30cec0ecec998da4cff1de96e1be97"
+  }
+ ]
+}

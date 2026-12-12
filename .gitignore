@@ -1,0 +1,6 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Bench / tooling artifacts
+*.svg.tmp

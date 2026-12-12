@@ -1,0 +1,58 @@
+{
+ "widths": [
+  480,
+  1024
+ ],
+ "files": {
+  "01doreameng.svg-w480": {
+   "bytes": 81032,
+   "sha256": "ca73464fd04691e0183a6c358ae74569f3637cd10d8101c43a78e43840eb8ba3",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "01doreameng.svg-w1024": {
+   "bytes": 214939,
+   "sha256": "2473b98259285fc04b53b516a7b0c2c4acdc465b1d3cd2346c362db130beb9ad",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "lilac.svg-w480": {
+   "bytes": 162585,
+   "sha256": "90ad5e2399d08012c82b77f37dc8306a48bc90d1110bdc4223db835297f91f15",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "lilac.svg-w1024": {
+   "bytes": 510832,
+   "sha256": "c2f1dfaae5fd391bdc7cf3d9573601f3fc44dcf11baf970a3f4f565e3c0e2c55",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "03butterfly.svg-w480": {
+   "bytes": 119010,
+   "sha256": "2617e7721078675af7636e1c6d7bbb9b650beda92ee4fd8adc70b4aedd5d2ee3",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "03butterfly.svg-w1024": {
+   "bytes": 283217,
+   "sha256": "01b10678f63ccc7ff604d262e9603337c51dec4c1859e6e9d0e5cc0e8d186e9e",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "04spring.svg-w480": {
+   "bytes": 89251,
+   "sha256": "d5a6fe6f5229133b50bc5de635650d1cb73bda81d79e2ce4220c0f1612d34124",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "04spring.svg-w1024": {
+   "bytes": 197152,
+   "sha256": "d19d5ab14b40e363afa29579a698100d8e0ae24b03e0dbe319baca770710cac3",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "shinchan.svg-w480": {
+   "bytes": 336,
+   "sha256": "0d9005e1e7854afd9efbc2221fb57121cba38aee421d028c7b68da5d19d23481",
+   "renderer": "cairosvg 2.8.2"
+  },
+  "shinchan.svg-w1024": {
+   "bytes": 1182,
+   "sha256": "f14fdad11b994efde6fdeb105eaa5857f5120060a0a6ba5ef447ad783c80a393",
+   "renderer": "cairosvg 2.8.2"
+  }
+ }
+}

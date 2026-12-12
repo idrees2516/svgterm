@@ -1,0 +1,9 @@
+{"version": 2, "width": 80, "height": 12, "timestamp": 1765000000, "env": {"SHELL": "/bin/bash", "TERM": "xterm-256color"}}
+[0.20,"o","\u001b[1;32m$\u001b[0m "]
+[0.55,"o","svgterm render demo.cast --theme dracula"]
+[0.75,"o","\r\n"]
+[0.95,"o","parsing \u001b[1mcast v2\u001b[0m (80x12) ... ok\r\n"]
+[1.15,"o","replaying terminal \u001b[32mdone\u001b[0m in 11ms\r\n"]
+[1.35,"o","emitting diff-based runs \u001b[35mOK\u001b[0m\r\n\r\n"]
+[1.60,"o","\u001b[2m# self-contained SVG, SMIL only, no JavaScript\u001b[0m\r\n"]
+[1.85,"o","\u001b[1;32m$\u001b[0m "]

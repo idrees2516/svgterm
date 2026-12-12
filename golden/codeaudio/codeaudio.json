@@ -1,0 +1,30 @@
+{
+ "qwen-h512-doreamon": {
+  "source_svg": "01doreameng.svg",
+  "reference": "Qwen-SVG sample decoder JS under node+linkedom",
+  "samples": 70400,
+  "rate": 16000,
+  "duration": 4.4,
+  "sha256_f32": "515c961b9f08d089c5b58eb75ca8d2aeaf799e54481b182b0f6a42d50a5f278a",
+  "sha256_python_port": "515c961b9f08d089c5b58eb75ca8d2aeaf799e54481b182b0f6a42d50a5f278a",
+  "js_deterministic": true,
+  "python_deterministic": true,
+  "py_vs_js_max_abs_diff": 0.0,
+  "py_vs_js_bitexact_samples": 70400,
+  "py_vs_js_bitexact_ratio": 1.0
+ },
+ "qwen-h1024-shinchan": {
+  "source_svg": "shinchan.svg",
+  "reference": "Qwen-SVG sample decoder JS under node+linkedom",
+  "samples": 120150,
+  "rate": 16000,
+  "duration": 7.509375,
+  "sha256_f32": "199a8eaff7a0e8aa4c6b7d99771ac3669dc13f64b1c64eccd3ed988df3d2d227",
+  "sha256_python_port": "199a8eaff7a0e8aa4c6b7d99771ac3669dc13f64b1c64eccd3ed988df3d2d227",
+  "js_deterministic": true,
+  "python_deterministic": true,
+  "py_vs_js_max_abs_diff": 0.0,
+  "py_vs_js_bitexact_samples": 120150,
+  "py_vs_js_bitexact_ratio": 1.0
+ }
+}

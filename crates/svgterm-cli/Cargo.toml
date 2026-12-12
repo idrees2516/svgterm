@@ -1,0 +1,28 @@
+[package]
+name = "svgterm-cli"
+description = "svgterm command line interface"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "svgterm"
+path = "src/main.rs"
+
+[dependencies]
+svgterm-core = { path = "../svgterm-core" }
+svgterm-player = { path = "../svgterm-player" }
+svgterm-generator = { path = "../svgterm-generator" }
+svgterm-vectorizer = { path = "../svgterm-vectorizer" }
+svgterm-connectors = { path = "../svgterm-connectors" }
+# Phase 0 substrate
+svgterm-grammar = { path = "../svgterm-grammar" }
+svgterm-kernel = { path = "../svgterm-kernel" }
+svgterm-golden = { path = "../svgterm-golden" }
+
+[features]
+default = []
+# Forward the generator's AI design stub so `svgterm info` can report it.
+ai = ["svgterm-generator/ai"]

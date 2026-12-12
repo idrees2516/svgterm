@@ -1,0 +1,13 @@
+[package]
+name = "svgterm-vectorizer"
+description = "Instantly vectorize plain text / ANSI logs into static or animated SVG"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+svgterm-core = { path = "../svgterm-core" }
+svgterm-player = { path = "../svgterm-player" }
+unicode-width = { workspace = true }
